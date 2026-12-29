@@ -1,0 +1,19 @@
+name: geomacro
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - geopolitics
+    - macro
+    - risk-gate
+    - critical-minerals
+    - remote
+about:
+  title: GeoMacro Global Risk Gate
+  description: Fail-closed pre-execution geopolitical, macro/FX, and critical-minerals Risk Gate across 100+ countries. Exposes 15 remote HTTP MCP tools with keyless discovery and Ed25519-signed advisory verdicts (execution_authorized=false). Optional x402 USDC/USDt0 pay-per-call billing ($0.05/$0.15/$0.25) with $0 fail-closed protection on insufficient evidence.
+  icon: https://geomacro.live/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://geomacro.live/api/mcp
